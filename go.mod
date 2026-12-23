@@ -5,7 +5,7 @@ go 1.26.1
 require (
 	connectrpc.com/connect v1.21.0
 	connectrpc.com/grpcreflect v1.3.0
-	github.com/ClickHouse/clickhouse-go/v2 v2.52.0
+	github.com/ClickHouse/clickhouse-go/v2 v2.53.0
 	github.com/Masterminds/squirrel v1.5.4
 	github.com/caarlos0/env/v11 v11.4.0
 	github.com/go-mysql-org/go-mysql v1.17.0
